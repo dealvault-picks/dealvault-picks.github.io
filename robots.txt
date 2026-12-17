@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dealvault-picks.github.io/sitemap.xml
